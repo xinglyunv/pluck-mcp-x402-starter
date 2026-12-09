@@ -1,0 +1,95 @@
+{
+  "url-markdown": {
+    "url": "https://example.com/",
+    "title": "Example Domain",
+    "description": "",
+    "canonical": null,
+    "price": null,
+    "currency": null,
+    "headings": [],
+    "markdown": "Example Domain \n \nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+    "links": [],
+    "jsonLdTypes": [],
+    "wordCount": 27,
+    "latencyMs": 50
+  },
+  "email-verify": {
+    "email": "test@example.com",
+    "validSyntax": true,
+    "deliverableLikely": false,
+    "domain": "example.com",
+    "mxFound": false,
+    "nullMx": true,
+    "mxRecords": [],
+    "disposable": false,
+    "freeProvider": false,
+    "roleAccount": false,
+    "emailProvider": "none",
+    "score": 5,
+    "verdict": "undeliverable_null_mx",
+    "latencyMs": 2
+  },
+  "domain-intel": {
+    "domain": "example.com",
+    "httpsReachable": true,
+    "httpStatus": 200,
+    "finalUrl": "https://example.com/",
+    "serverHeader": "cloudflare",
+    "poweredBy": null,
+    "dnsProvider": "Cloudflare",
+    "aRecords": [
+      "172.66.147.243",
+      "104.20.23.154"
+    ],
+    "mxRecords": [
+      ""
+    ],
+    "nsRecords": [
+      "hera.ns.cloudflare.com",
+      "elliott.ns.cloudflare.com"
+    ],
+    "hasSpf": true,
+    "spfRecord": "v=spf1 -all",
+    "hasDmarc": true,
+    "dmarcRecord": "v=DMARC1;p=reject;sp=reject;adkim=s;aspf=s",
+    "securityScore": 100,
+    "latencyMs": 15
+  },
+  "seo-meta-audit": {
+    "url": "https://example.com/",
+    "seoGeoScore": 0,
+    "grade": "F",
+    "title": {
+      "text": "Example Domain",
+      "length": 14,
+      "ok": false
+    },
+    "description": {
+      "text": "",
+      "length": 0,
+      "ok": false
+    },
+    "canonical": null,
+    "h1Count": 0,
+    "hasViewport": false,
+    "hasOpenGraph": false,
+    "hasTwitterCard": false,
+    "jsonLdTypes": [],
+    "hasLlmsTxt": false,
+    "robotsTxtFound": false,
+    "aiCrawlersBlocked": [],
+    "fixes": [
+      "Adjust <title> length to 25-68 chars (currently 14).",
+      "Set meta description to 90-170 chars (currently 0).",
+      "Add <link rel=\"canonical\"> to consolidate ranking signals.",
+      "Use exactly one <h1> heading (found 0).",
+      "Add mobile <meta name=\"viewport\"> tag.",
+      "Add og:title and og:image tags for social & link previews.",
+      "Add twitter:card meta tag.",
+      "Add Schema.org JSON-LD (Product, Offer, FAQPage) for AI search citations.",
+      "Publish /llms.txt so ChatGPT, Claude, and Perplexity index your offerings cleanly.",
+      "Publish /robots.txt with Sitemap directive."
+    ],
+    "latencyMs": 20
+  }
+}
